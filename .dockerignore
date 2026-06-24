@@ -1,0 +1,44 @@
+# Docker ignore file
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Streamlit
+.streamlit/cache/
+.streamlit/cache_v1/
+
+# Data (too large for image)
+data/vector_store/*.faiss
+data/vector_store/*.pkl
+data/uploaded_documents/*
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary
+*.tmp
+temp/
